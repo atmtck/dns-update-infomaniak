@@ -14,4 +14,4 @@ cp "$SCRIPT_DIR"/dns-update-infomaniak.service "$SCRIPT_DIR"/dns-update-infomani
 chmod 644 /etc/systemd/system/dns-update-infomaniak.service /etc/systemd/system/dns-update-infomaniak.timer
 
 systemctl daemon-reload
-systemctl enable dns-update-infomaniak.timer
+systemctl enable --now dns-update-infomaniak.timer
